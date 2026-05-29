@@ -17,6 +17,7 @@ Willkommen bei der automatisierten Open-Source-Infrastruktur für das deutsche G
 | Applikation | Einsatzzweck & Mehrwert | Sicherheitsstufe | Deployment |
 | :--- | :--- | :--- | :--- |
 | **icd1011agent** | KI-gestützter Codierungs-Assistent für medizinische Dokumentation (ICD-10-GM & ICD-11). VNet-isoliert, RBAC-only, BYOK optional. | **Zero External Cloud Traffic** | [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fhelloworld-germany%2Ficd10agent%2Fmain%2Finfra%2Fmain.json/uiFormDefinitionUri/https%3A%2F%2Fraw.githubusercontent.com%2Fhelloworld-germany%2Ficd10agent%2Fmain%2Finfra%2FuiFormDefinition.json) |
+| **kdlagent** | KI-Klassifikator für klinische Dokumente (Text, PDFs, Bilder, Audio) gegen die **DVMD KDL CodeSystem** (Klinische Dokumentenklassen-Liste). Dual-Call GPT-Verifikation, VNet-isoliert, RBAC-only. | **Zero External Cloud Traffic** | [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fhelloworld-germany%2Fkdlagent%2Fmain%2Finfra%2Fmain.json/uiFormDefinitionUri/https%3A%2F%2Fraw.githubusercontent.com%2Fhelloworld-germany%2Fkdlagent%2Fmain%2Finfra%2FuiFormDefinition.json) |
 
 ---
 
